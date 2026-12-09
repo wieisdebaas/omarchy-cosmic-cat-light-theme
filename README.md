@@ -2,6 +2,8 @@
 
 Omarchy theme by [wieisdebaas](https://github.com/wieisdebaas) — part of the **Cat themes** series.
 
+![Cosmic cat](backgrounds/1-cosmic-cat-nebula.jpg)
+
 ![Desktop preview](preview.png)
 
 ## Install
